@@ -107,12 +107,11 @@ The Power BI dashboard presents delivery performance and customer experience ins
 
 ### Delivery Performance Dashboard
 
-![Olist Delivery Performance Dashboard](delivery-performance.png)
+[Olist Delivery Performance Dashboard](olist/delivery-performance.png)
 
 ### Customer Experience Dashboard
 
-![Olist Customer Experience Dashboard](customer-Experience.png)
-
+[Olist Customer Experience Dashboard](olist/customer-Experience.png)
 The dashboards focus on:
 
 - Delivery performance overview.
